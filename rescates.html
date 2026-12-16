@@ -1,110 +1,215 @@
-﻿<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Listado de casos de rescate registrados en el prototipo Huellas de Esperanza.">
-    <title>Huellas de Esperanza | Casos de rescate</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <h1>Huellas de Esperanza</h1>
-        <p>Sistema de control de rescate y adopción animal</p>
-    </header>
-
-    <nav aria-label="Navegación principal">
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="reportar.html">Reportar un rescate</a></li>
-            <li><a href="rescates.html" aria-current="page">Consultar rescates</a></li>
-        </ul>
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="Listado de casos de rescate registrados en el prototipo Huellas de Esperanza." name="description"/>
+  <title>
+   Huellas de Esperanza | Casos de rescate
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body class="rescue-app">
+  <a class="skip" href="#contenido-principal">
+   Saltar al contenido
+  </a>
+  <header class="masthead app-header">
+   <div class="wrap app-heading">
+    <h1 class="brand">
+     ✳
+     Huellas de Esperanza
+    </h1>
+    <p>
+     Sistema de control de rescate y adopción animal
+    </p>
+    <nav aria-label="Navegación principal" class="app-nav">
+     <ul>
+      <li>
+       <a href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a href="reportar.html">
+        Reportar un rescate
+       </a>
+      </li>
+      <li>
+       <a aria-current="page" href="rescates.html">
+        Consultar rescates
+       </a>
+      </li>
+     </ul>
     </nav>
-
-    <main id="contenido-principal">
-        <section aria-labelledby="titulo-listado">
-            <h2 id="titulo-listado">Listado de casos registrados</h2>
-            <p>
-                La tabla presenta registros ficticios para demostrar la organización
+   </div>
+  </header>
+  <main class="wrap app-main" id="contenido-principal">
+   <section aria-labelledby="titulo-listado" class="app-section">
+    <h2 class="app-section-title" id="titulo-listado">
+     Listado de casos registrados
+    </h2>
+    <p>
+     La tabla presenta registros ficticios para demostrar la organización
                 de la información y los estados de seguimiento del sistema.
-            </p>
-
-            <article>
-                <h3>Casos de rescate</h3>
-                <table>
-                    <caption>Registros de demostración del sistema Huellas de Esperanza</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Código</th>
-                            <th scope="col">Nombre provisional</th>
-                            <th scope="col">Categoría</th>
-                            <th scope="col">Ubicación</th>
-                            <th scope="col">Urgencia</th>
-                            <th scope="col">Estado del caso</th>
-                            <th scope="col">Responsable o destino</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">RES-001</th>
-                            <td>Luna</td>
-                            <td>Perros</td>
-                            <td>Sector de demostración A</td>
-                            <td>Alta</td>
-                            <td>En tratamiento</td>
-                            <td>Equipo veterinario</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">RES-002</th>
-                            <td>Milo</td>
-                            <td>Gatos</td>
-                            <td>Sector de demostración B</td>
-                            <td>Media</td>
-                            <td>En adopción</td>
-                            <td>Equipo de voluntariado</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">RES-003</th>
-                            <td>Ave rescatada</td>
-                            <td>Fauna silvestre</td>
-                            <td>Sector de demostración C</td>
-                            <td>Alta</td>
-                            <td>Derivado a autoridad competente</td>
-                            <td>Autoridad competente</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </article>
-        </section>
-
-        <section aria-labelledby="estados">
-            <h2 id="estados">Criterios de seguimiento</h2>
-            <article>
-                <h3>Animales domésticos</h3>
-                <p>
-                    El seguimiento previsto comprende los estados Rescatado,
+    </p>
+    <article class="card">
+     <h3>
+      Casos de rescate
+     </h3>
+     <div class="table-wrap">
+      <table class="rescue-table" role="table">
+       <caption>
+        Registros de demostración del sistema Huellas de Esperanza
+       </caption>
+       <thead role="rowgroup">
+        <tr role="row">
+         <th role="columnheader" scope="col">
+          Código
+         </th>
+         <th role="columnheader" scope="col">
+          Nombre provisional
+         </th>
+         <th role="columnheader" scope="col">
+          Categoría
+         </th>
+         <th role="columnheader" scope="col">
+          Ubicación
+         </th>
+         <th role="columnheader" scope="col">
+          Urgencia
+         </th>
+         <th role="columnheader" scope="col">
+          Estado del caso
+         </th>
+         <th role="columnheader" scope="col">
+          Responsable o destino
+         </th>
+        </tr>
+       </thead>
+       <tbody role="rowgroup">
+        <tr role="row">
+         <th data-label="Código" role="rowheader" scope="row">
+          RES-001
+         </th>
+         <td data-label="Nombre provisional" role="cell">
+          Luna
+         </td>
+         <td data-label="Categoría" role="cell">
+          Perros
+         </td>
+         <td data-label="Ubicación" role="cell">
+          Sector de demostración A
+         </td>
+         <td data-label="Urgencia" role="cell">
+          <span class="badge badge-high">
+           Alta
+          </span>
+         </td>
+         <td data-label="Estado del caso" role="cell">
+          En tratamiento
+         </td>
+         <td data-label="Responsable o destino" role="cell">
+          Equipo veterinario
+         </td>
+        </tr>
+        <tr role="row">
+         <th data-label="Código" role="rowheader" scope="row">
+          RES-002
+         </th>
+         <td data-label="Nombre provisional" role="cell">
+          Milo
+         </td>
+         <td data-label="Categoría" role="cell">
+          Gatos
+         </td>
+         <td data-label="Ubicación" role="cell">
+          Sector de demostración B
+         </td>
+         <td data-label="Urgencia" role="cell">
+          <span class="badge badge-medium">
+           Media
+          </span>
+         </td>
+         <td data-label="Estado del caso" role="cell">
+          En adopción
+         </td>
+         <td data-label="Responsable o destino" role="cell">
+          Equipo de voluntariado
+         </td>
+        </tr>
+        <tr role="row">
+         <th data-label="Código" role="rowheader" scope="row">
+          RES-003
+         </th>
+         <td data-label="Nombre provisional" role="cell">
+          Ave rescatada
+         </td>
+         <td data-label="Categoría" role="cell">
+          Fauna silvestre
+         </td>
+         <td data-label="Ubicación" role="cell">
+          Sector de demostración C
+         </td>
+         <td data-label="Urgencia" role="cell">
+          <span class="badge badge-high">
+           Alta
+          </span>
+         </td>
+         <td data-label="Estado del caso" role="cell">
+          Derivado a autoridad competente
+         </td>
+         <td data-label="Responsable o destino" role="cell">
+          Autoridad competente
+         </td>
+        </tr>
+       </tbody>
+      </table>
+     </div>
+    </article>
+   </section>
+   <section aria-labelledby="estados" class="app-section">
+    <h2 class="app-section-title" id="estados">
+     Criterios de seguimiento
+    </h2>
+    <div class="card-grid app-cards">
+     <article class="card">
+      <h3>
+       Animales domésticos
+      </h3>
+      <p>
+       El seguimiento previsto comprende los estados Rescatado,
                     En tratamiento, En adopción y Adoptado.
-                </p>
-            </article>
-            <article>
-                <h3>Fauna silvestre</h3>
-                <p>
-                    Cuando corresponda, el caso se deriva a la autoridad competente,
+      </p>
+     </article>
+     <article class="card">
+      <h3>
+       Fauna silvestre
+      </h3>
+      <p>
+       Cuando corresponda, el caso se deriva a la autoridad competente,
                     de acuerdo con el flujo definido en el diseño académico de la Unidad 1.
-                </p>
-            </article>
-        </section>
-
-        <section aria-labelledby="nuevo-reporte">
-            <h2 id="nuevo-reporte">Registrar otro caso</h2>
-            <p><a href="reportar.html">Ir al formulario de reporte de rescate</a></p>
-        </section>
-    </main>
-
-    <footer>
-        <p>Actividad Autónoma #3 – Desarrollo de Sistemas Informáticos.</p>
-        <p>Prototipo académico de la Universidad Técnica de Manabí.</p>
-    </footer>
-</body>
+      </p>
+     </article>
+    </div>
+   </section>
+   <section aria-labelledby="nuevo-reporte" class="app-section">
+    <h2 class="app-section-title" id="nuevo-reporte">
+     Registrar otro caso
+    </h2>
+    <p>
+     <a class="btn btn-primary" href="reportar.html">
+      Ir al formulario de reporte de rescate
+     </a>
+    </p>
+   </section>
+  </main>
+  <footer class="footer app-footer wrap">
+   <p>
+    Actividad Autónoma #6 – Desarrollo de Sistemas Informáticos.
+   </p>
+   <p>
+    Prototipo académico de la Universidad Técnica de Manabí.
+   </p>
+  </footer>
+ </body>
 </html>
-

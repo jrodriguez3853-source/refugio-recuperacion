@@ -169,140 +169,59 @@ section[id] { scroll-margin-top: 20px; margin-bottom: 38px; }
     *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
 
-/* Actividad 6 - Integracion responsive */
-
-*,
-*::before,
-*::after {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    min-width: 0;
-    line-height: 1.6;
-}
-
-header,
-footer {
-    padding: 24px;
-}
-
-main {
-    width: min(1200px, 100%);
-    margin-inline: auto;
-    padding: 32px;
-}
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 16px;
-    list-style: none;
-    padding: 0;
-}
-
-nav a {
-    display: block;
-    padding: 12px 18px;
-    text-decoration: none;
-    border-radius: 10px;
-}
-
-main section {
-    min-width: 0;
-    margin-bottom: 24px;
-}
-
-form {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 18px;
-    width: 100%;
-}
-
-input:not([type="checkbox"]):not([type="radio"]),
-select,
-textarea {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-}
-
-fieldset {
-    min-width: 0;
-    grid-column: 1 / -1;
-}
-
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-table {
-    width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
-}
-
-th,
-td {
-    padding: 14px;
-    overflow-wrap: anywhere;
-    vertical-align: top;
-}
-
+/* 7. Integración del sistema de rescate: Actividad 6 */
+.rescue-app .app-heading { padding-block: 26px 18px; }
+.rescue-app .app-header { border-bottom: 5px solid var(--secondary); }
+.app-heading > p { color: var(--muted); margin-block: 6px 18px; }
+.app-nav { display: block; }
+.app-nav ul { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 0; list-style: none; }
+.app-nav a { display: block; padding: 10px 16px; border-radius: 8px; background: #eee9fa; color: var(--primary); }
+.app-nav a:is(:hover, :focus, [aria-current="page"]) { background: var(--primary); color: white; text-decoration: none; }
+.app-main { display: grid; gap: 32px; padding-block: 30px; }
+.app-section { min-width: 0; display: grid; gap: 14px; }
+.app-section-title { color: var(--primary); border-top: 2px solid var(--ink); padding-top: 12px; font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.app-section > p { color: var(--muted); }
+.app-hero { background: #e8e1ff; padding: clamp(18px, 4vw, 36px); border-radius: 44px 18px 18px 18px; }
+.app-hero .app-section-title { border: 0; padding: 0; font-size: clamp(1.9rem, 5vw, 3.5rem); line-height: 1.1; }
+.app-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.app-summary .app-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.metric-card { border-top: 5px solid var(--secondary); }
+.metric-card h3 { font-size: 1.05rem; color: var(--primary); }
+.metric-card strong { display: block; font-size: 2rem; color: var(--primary); }
+.app-links { padding: 0; list-style: none; margin: 0; }
+.app-form { padding: 14px 0 0; }
+.app-form fieldset { grid-column: 1 / -1; min-width: 0; border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: flex; flex-wrap: wrap; gap: 14px; }
+.app-form legend { font-weight: 700; }
+.radio-option { display: flex; align-items: center; gap: 7px; }
+.radio-option input { accent-color: var(--primary); width: 18px; height: 18px; }
+.app-form .full-field { grid-column: 1 / -1; }
+.field textarea { width: 100%; min-width: 0; max-width: 100%; resize: vertical; font: inherit; padding: 12px; border: 1px solid #827b93; border-radius: 7px; color: var(--ink); background: var(--surface); }
+.field textarea:focus { outline: 2px solid var(--focus); box-shadow: 0 0 0 5px rgba(104,70,186,.13); }
+.table-wrap { min-width: 0; margin-top: 12px; }
+.rescue-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9rem; }
+.rescue-table caption { text-align: left; color: var(--muted); padding-bottom: 12px; }
+.rescue-table thead { background: var(--primary); color: white; }
+.rescue-table :is(th, td) { text-align: left; vertical-align: top; padding: 12px 8px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.rescue-table tbody tr:nth-child(even) { background: #f3effc; }
+.rescue-table tbody tr:hover { background: #fff4d5; }
+.app-footer { margin-top: 12px; }
 @media (min-width: 768px) and (max-width: 1023px) {
-    main {
-        padding: 20px;
-    }
-
-    nav ul {
-        gap: 10px;
-    }
-
-    form {
-        gap: 12px;
-    }
-
-    th,
-    td {
-        padding: 10px;
-    }
+    .app-summary .app-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .rescue-table { font-size: .8rem; }
+    .rescue-table :is(th, td) { padding: 8px 5px; }
 }
-
 @media (max-width: 767px) {
-    header,
-    main,
-    footer {
-        padding: 16px;
-    }
-
-    nav ul {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    nav a {
-        width: 100%;
-    }
-
-    form {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    table {
-        font-size: 12px;
-    }
-
-    th,
-    td {
-        padding: 6px;
-    }
-
-    button {
-        max-width: 100%;
-        white-space: normal;
-    }
+    .rescue-app .wrap { width: calc(100% - 28px); }
+    .app-nav ul { flex-direction: column; align-items: stretch; }
+    .app-main { gap: 24px; padding-block: 20px; }
+    .app-cards, .app-summary .app-cards, .app-form { grid-template-columns: minmax(0, 1fr); }
+    .app-form fieldset { flex-direction: column; }
+    .app-links li, .app-links .btn, .app-form .actions .btn { width: 100%; }
+    .rescue-table, .rescue-table tbody, .rescue-table tbody tr { display: block; width: 100%; }
+    .rescue-table caption { display: block; }
+    .rescue-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+    .rescue-table tbody tr { margin-bottom: 14px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+    .rescue-table tbody :is(th, td) { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 8px; align-items: start; padding: 9px 4px; }
+    .rescue-table tbody :is(th, td)::before { content: attr(data-label); color: var(--primary); font-weight: 700; }
+    .rescue-table .badge { justify-self: start; }
 }
