@@ -168,3 +168,141 @@ section[id] { scroll-margin-top: 20px; margin-bottom: 38px; }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Actividad 6 - Integracion responsive */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 0;
+    line-height: 1.6;
+}
+
+header,
+footer {
+    padding: 24px;
+}
+
+main {
+    width: min(1200px, 100%);
+    margin-inline: auto;
+    padding: 32px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+main section {
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
+
+input:not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+fieldset {
+    min-width: 0;
+    grid-column: 1 / -1;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 14px;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    main {
+        padding: 20px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    form {
+        gap: 12px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    header,
+    main,
+    footer {
+        padding: 16px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a {
+        width: 100%;
+    }
+
+    form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 6px;
+    }
+
+    button {
+        max-width: 100%;
+        white-space: normal;
+    }
+}
